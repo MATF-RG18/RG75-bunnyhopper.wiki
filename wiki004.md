@@ -1,0 +1,2 @@
+Uvedeno pracenje trenutnog rezultata i najveceg rezultata, game menu jos nije uveden.
+Plan za sledecu nedelju je da uvedem teksture(materijal) za prepreke kao i uvodjenje izvora svetlosti kao i da ponovo probam da uvedem game menu.
